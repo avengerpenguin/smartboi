@@ -1,0 +1,12 @@
+{#include base}
+    <h1>Ask</h1>
+
+    <form hx-get="/search" hx-target="#result">
+        <label>
+            <input type="text" name="q"/>
+        </label>
+        <input type="submit">
+    </form>
+
+    <ol id="result"></ol>
+{/include}
